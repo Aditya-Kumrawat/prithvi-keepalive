@@ -11,4 +11,4 @@ jobs:
     steps:
       - name: Ping API
         run: |
-          curl https://aditya k2709-terra_pritavi.hf.space/health
+          curl https://adityak2709-terra-pritavi.hf.space/health
