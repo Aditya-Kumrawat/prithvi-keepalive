@@ -1,1 +1,14 @@
+name: Keep HF Space Alive
 
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping API
+        run: |
+          curl https://aditya k2709-terra_pritavi.hf.space/health
